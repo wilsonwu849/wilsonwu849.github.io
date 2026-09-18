@@ -35,3 +35,12 @@ The introduction summarizes the research themes of these three papers. No curren
 - Original SHA256: 1e60faaeb766c897d18dc08772c6e88644073204130282ec91b2fd5c35314467
 
 DeCoNav has an empty public GitHub repository as of verification; no released-code link is shown.
+
+## Guestbook
+
+- Service: https://giscus.app/
+- Storage: GitHub Discussions in wilsonwu849/wilsonwu849.github.io, Announcements category.
+- Fixed mapping: specific term `Guestbook`, strict matching enabled.
+- The first real comment creates the discussion; no sample comments were posted during setup.
+- The GitHub App is installed only for this repository, with metadata read and discussions read/write permissions.
+- Visitors can read publicly; posting requires their own GitHub authorization.
